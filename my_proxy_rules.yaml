@@ -14,3 +14,5 @@ payload:
 ##- DOMAIN-SUFFIX,aixj.vip
 - DOMAIN-SUFFIX,huggingface.co
 - DOMAIN-SUFFIX,xethub.hf.co
+- DOMAIN-SUFFIX,i.ytimg.com
+- DOMAIN-SUFFIX,pbs.twimg.com
